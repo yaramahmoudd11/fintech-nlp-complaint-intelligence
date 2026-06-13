@@ -1,0 +1,19 @@
+{
+  "model_name": "product_classifier",
+  "target": "product",
+  "accuracy": 0.8591,
+  "classes": [
+    "Checking or savings account",
+    "Credit card",
+    "Credit card or prepaid card",
+    "Credit reporting or other personal consumer reports",
+    "Credit reporting, credit repair services, or other personal consumer reports",
+    "Debt collection",
+    "Money transfer, virtual currency, or money service",
+    "Mortgage",
+    "Student loan",
+    "Vehicle loan or lease"
+  ],
+  "rows_used": 49086,
+  "model_path": "models\\product_classifier.joblib"
+}

@@ -1,0 +1,19 @@
+{
+  "model_name": "issue_classifier",
+  "target": "issue",
+  "accuracy": 0.7718,
+  "classes": [
+    "Attempts to collect debt not owed",
+    "False statements or representation",
+    "Improper use of your report",
+    "Incorrect information on your report",
+    "Managing an account",
+    "Problem with a credit reporting company's investigation into an existing problem",
+    "Problem with a purchase shown on your statement",
+    "Took or threatened to take negative or legal action",
+    "Trouble during payment process",
+    "Written notification about debt"
+  ],
+  "rows_used": 39432,
+  "model_path": "models\\issue_classifier.joblib"
+}

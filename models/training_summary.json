@@ -1,0 +1,40 @@
+{
+  "product_classifier": {
+    "model_name": "product_classifier",
+    "target": "product",
+    "accuracy": 0.8591,
+    "classes": [
+      "Checking or savings account",
+      "Credit card",
+      "Credit card or prepaid card",
+      "Credit reporting or other personal consumer reports",
+      "Credit reporting, credit repair services, or other personal consumer reports",
+      "Debt collection",
+      "Money transfer, virtual currency, or money service",
+      "Mortgage",
+      "Student loan",
+      "Vehicle loan or lease"
+    ],
+    "rows_used": 49086,
+    "model_path": "models\\product_classifier.joblib"
+  },
+  "issue_classifier": {
+    "model_name": "issue_classifier",
+    "target": "issue",
+    "accuracy": 0.7718,
+    "classes": [
+      "Attempts to collect debt not owed",
+      "False statements or representation",
+      "Improper use of your report",
+      "Incorrect information on your report",
+      "Managing an account",
+      "Problem with a credit reporting company's investigation into an existing problem",
+      "Problem with a purchase shown on your statement",
+      "Took or threatened to take negative or legal action",
+      "Trouble during payment process",
+      "Written notification about debt"
+    ],
+    "rows_used": 39432,
+    "model_path": "models\\issue_classifier.joblib"
+  }
+}
